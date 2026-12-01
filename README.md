@@ -4,6 +4,8 @@ Proyecto final del P.E. Data Engineer Multicloud (módulo Azure). Plataforma de 
 
 **Estado vigente:** la plataforma completa a escala **1:1.000** (1.500 pedidos, 3.489 líneas, 1.425 pagos), ejecutada en mi suscripción el 2026-11-26, con los 7 números de control del caso y una extensión propia.
 
+> **Nota (2026-12-01):** el proyecto fue aprobado y desmonté la plataforma para no generar cargos: borré el grupo de recursos `rg-pede-gramos-dev-brs-001` completo (Databricks, Azure SQL, ADLS, Data Factory y Key Vault). Los recursos que se nombran abajo ya no existen en Azure. La evidencia de que funcionó es el código de este repositorio (`adf/`, `notebooks/`, `databricks/`) y las capturas y resultados de [`evidencia.md`](evidencia.md). Se puede volver a montar con el script del curso.
+
 ## Qué leer primero
 
 | Archivo | Qué contiene |
